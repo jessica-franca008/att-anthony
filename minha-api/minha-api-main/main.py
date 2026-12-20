@@ -11,8 +11,8 @@ app = FastAPI()
 @app.get('/', status_code=HTTPStatus.OK, response_model=Aluno)
 def aluno():
     return {
-        'matricula': '2024118isinf0020',
-        'nome': 'Maria Clara',
+        'matricula': '2024118isinf0076',
+        'nome': 'jessica',
     }
 
 
